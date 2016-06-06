@@ -4,10 +4,10 @@
 * JavaScript
 * Julia
 
-Underlying Problem Being Addressed
-Web developers only want to learn one language for both client programming and server programming.
-Julia does not yet have a well developed web framework
-Existing web frameworks for other languages are too imperative
+### Underlying Problem Being Addressed
+* Web developers only want to learn one language for both client programming and server programming.
+* Julia does not yet have a well developed web framework.
+** Existing web frameworks for other languages are too imperative
 
 Dominant Coding Paradigm
 Imperative
