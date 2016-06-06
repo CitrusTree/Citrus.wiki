@@ -127,7 +127,7 @@
 ### Database Migrations
 * node-db-migrate package (https://github.com/db-migrate/node-db-migrate), https://db-migrate.readthedocs.io/en/latest/Getting%20Started/the%20commands/) and others.
   * db-migrate makes use of text scripting. It does not have an easy to use GUI interface that allows scripts to be generated.
-  * Database components, such as tables, field types, foreign key constraints, indexes, etc. are stored in the component dictionary.
+* Database components, such as tables, field types, foreign key constraints, indexes, etc. are stored in the component dictionary.
     * Since these are already available, and since Citrus incorporates its own component-based version control system and configuration management system, database migrations are relatively straightforward matter.
 
 ### Definition of Database Test Data
