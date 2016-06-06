@@ -1,6 +1,6 @@
 ### JavaScript and NodeJS
 
-A variety of tools, most of which are in a specific build language, typically an Embedded Domain Specific Language.
+A variety of tools, most of which are in a specific build language, which is typically an Embedded Domain Specific Language.
 
 ### Citrus
 Built into Citrus and fully integrated with the language and the environment.
