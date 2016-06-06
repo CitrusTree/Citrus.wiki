@@ -18,7 +18,7 @@
 * Excellent. Julia's syntax is beautiful and rich enough to signal intent to developers, yet simple enough to enable true Scheme-style macros to be written. This is an unusual combination that is very powerful.
 
 ### Package Manager
-* NPM https://www.npmjs.com/
+* [NPM](https://www.npmjs.com/)
 * Pkg (fully integrated into the Julia language)
 
 ### Number of Publically Available Web-Related Packages
@@ -26,7 +26,7 @@
 * A few dozen (https://github.com/JuliaWeb)
 
 ### Mathematical Representation
-* MathJAX (https://www.mathjax.org/). Complex to write.
+* [MathJAX](https://www.mathjax.org/). Complex to write.
 * Simply create a hierarchy of the correct mathematical components in Citrus and the correct symbolism will be laid out.
 
 ### Client-side Development
@@ -66,68 +66,71 @@
 * Attached as a list directly to components, which minimizes source code cluttering. User name and timestamp tracking is automatic. Can be attached to project level tasks as subtasks for greater management visibility.
   * All task information about a component type can be accessed by running reports against all instances of that type. This helps managers in assigning tasks and in estimating time required.
 
-Requirements and User Stories
-No framework support. External tools must be used.
-Attached directly to component. Makes use of the different levels of the Citrus project component hierarchy to locate requirements at the appropriate level.
+### Requirements and User Stories
+* No framework support. External tools must be used.
+* Attached directly to component. Makes use of the different levels of the Citrus project component hierarchy to locate requirements at the appropriate level.
 
-Program Storage
-Stored in collections of text files scattered across multiple directories.
-Stored in multiple levels of version control dictionary databases along with all components and project data. This boosts security and code integrity and allows management to control exactly which components and versions are allowed into their applications and in which business units.
+### Program Storage
+* Stored in collections of text files scattered across multiple directories.
+* Stored in multiple levels of version control dictionary databases along with all components and project data. This boosts security and code integrity and allows management to control exactly which components and versions are allowed into their applications and in which business units.
 
-Project Reporting
-Separate tools are used.
-Tightly integrated with the code, tests, documentation, etc.
+### Project Reporting
+* Separate tools are used.
+* Tightly integrated with the code, tests, documentation, etc.
 
-Documentation and Literate Programming
-JavaScript has automated API generation tools and Markdown processors, but these are modest advances.
-Built right into Citrus' component framework. All documentation of components is done once in the component dictionary for generic properties and then again, at the instantiated component level, in the project dictionary for more specific information. Citrus has an advantage over conventional approaches of storing its documentation right next to the source code.
+### Documentation and Literate Programming
+* JavaScript has automated API generation tools and Markdown processors, but these are modest advances.
+* Built right into Citrus' component framework.
+  * All documentation of components is done once in the component dictionary for generic properties and then again, at the instantiated component level, in the project dictionary for more specific information.
+  * Citrus has an advantage over conventional approaches of storing its documentation right next to the source code.
 
-Automated IJulia Notebook Generation
-No support for automated generation.
-IJulia notebooks, with documentation and tests, can be automatically generated from Citrus components.
+### Automated IJulia Notebook Generation
+* No support for automated generation.
+* IJulia notebooks, with documentation and tests, can be automatically generated from Citrus components.
 
-Checklists
-Not used to any significant extent.
-Built into the component types. Checklists have long been a staple of pilots and have recently become more common in surgeries, after studies showed that patients received better treatment outcomes when they were used. When a developer completes a component, he or she can then check items off of the checklist to make sure that nothing important was missed.
+### Checklists
+* Not used to any significant extent.
+* Built into the component types. Checklists have long been a staple of pilots and have recently become more common in surgeries, after studies showed that patients received better treatment outcomes when they were used. When a developer completes a component, he or she can then check items off of the checklist to make sure that nothing important was missed.
 
-Input Validation
-Program specification is based on the conventional approach of free form text entry into text editors. This requires developers to do an excessive amount of searching in what often should be, but usually isn't, a sharply constrained search space to find an appropriate program object. It also requires an excessive number of decisions to be made, down to the level of which characters to enter. In short, too much overspecification.
-In Citrus, the developer is presented, as much as possible, with selections rather than free form text fields (though the latter are often required).
+### Input Validation
+* Program specification is based on the conventional approach of free form text entry into text editors.
+  * This requires developers to do an excessive amount of searching in what often should be, but usually isn't, a sharply constrained search space to find an appropriate program object.
+  * It also requires an excessive number of decisions to be made, down to the level of which characters to enter. In short, too much overspecification.
+* In Citrus, the developer is presented, as much as possible, with selections rather than free form text fields (though the latter are often required).
 
-Pre-conditions and Post-conditions
-Requires a separate library. Assertions must be mixed in with the source code. While assertions convey useful information about the source code, they may in some situations obscure the developers intent due to cluttering.
-Function components (which is most components) allow pre- and post-conditions to be specified on all parameters and selectively turned on and off. Also, input validation constraints (which operate at component specification time) can also be repurposed as runtime assertions.
+### Pre-conditions and Post-conditions
+* Requires a separate library. Assertions must be mixed in with the source code. While assertions convey useful information about the source code, they may in some situations obscure the developers intent due to cluttering.
+* Function components (which is most components) allow pre- and post-conditions to be specified on all parameters and selectively turned on and off. Also, input validation constraints (which operate at component specification time) can also be repurposed as runtime assertions.
 
-Error Tracking
-Rarely even done.
-All PRE and POST condition failures are automatically recorded in the component type and stored in the component type dictionary. The number of modifications to the component can be stored as well.
-These can later be extracted for statistical analysis, along with information about the number of SLOCs in the component, etc.
+### Error Tracking
+* Rarely even done.
+* All PRE and POST condition failures are automatically recorded in the component type and stored in the component type dictionary. The number of modifications to the component can be stored as well.
+  * These can later be extracted for statistical analysis, along with information about the number of SLOCs in the component, etc.
 
-Testing
-A wide variety of tools. With all of these, developers will almost always write the tests in a separate file from the source code they are testing. This can easily lead to stale tests.
-All components that instantiate as functions have a testing component type automatically created for them.
-This type defines fields and conditions for all of a function's inputs and outputs. These may be inherited from the parent component's definition. 
-These components simplify the entry of test data. They can optionally check input and output values against previously defined constraints.
+### Testing
+* A wide variety of tools. With all of these, developers will almost always write the tests in a separate file from the source code they are testing. This can easily lead to stale tests.
+* All components that instantiate as functions have a testing component type automatically created for them.
+  * This type defines fields and conditions for all of a function's inputs and outputs. These may be inherited from the parent component's definition. 
+  * These components simplify the entry of test data. They can optionally check input and output values against previously defined constraints.
+  * Build-up and tear-down code can also be added to the test components.
+    * Citrus has an advantage here as well, since it can automatically determine which variables will need to be included in the build-ups and tear-downs.
+    * Also, test values in the components can be quickly referenced by selection, rather than having to be re-entered.
 
+### Build Process
+* A variety of tools, most of which are in a specific build language, typically an Embedded Domain Specific Language.
+* Defined by components retrieved from the component dictionary, which are then further specified by editing their fields. The main advantage over existing scripting languages is that developers don't have to remember the details of a new language that they only use occasionally.
 
-Build-up and tear-down code can also be added to the test components. Citrus has an advantage here as well, since it can automatically determine which variables will need to be included in the build-ups and tear-downs. Also, test values in the components can be quickly referenced by selection, rather than having to be re-entered.
+### Shell Scripting
+* bash, zsh, csh, Powershell, MSDOS scripts.
+* Shell scripts are components that are stored in the component dictionary along with other components. Running a shell command or script just becomes a matter of instantiating the script by filling in its parameters and then executing the shell command or script. Inputs can be validated, just as they are for other programs and functions.
 
-Build Process
-A variety of tools, most of which are in a specific build language, typically an Embedded Domain Specific Language.
-Defined by components retrieved from the component dictionary, which are then further specified by editing their fields. The main advantage over existing scripting languages is that developers don't have to remember the details of a new language that they only use occasionally.
+### Database Migrations
+* node-db-migrate package (https://github.com/db-migrate/node-db-migrate), https://db-migrate.readthedocs.io/en/latest/Getting%20Started/the%20commands/) and others.
+  * db-migrate makes use of text scripting. It does not have an easy to use GUI interface that allows scripts to be generated.
+  * Database components, such as tables, field types, foreign key constraints, indexes, etc. are stored in the component dictionary.
+    * Since these are already available, and since Citrus incorporates its own component-based version control system and configuration management system, database migrations are relatively straightforward matter.
 
-Shell Scripting
-bash, zsh, csh, Powershell, MSDOS scripts.
-Shell scripts are components that are stored in the component dictionary along with other components. Running a shell command or script just becomes a matter of instantiating the script by filling in its parameters and then executing the shell command or script. Inputs can be validated, just as they are for other programs and functions.
-
-Database Migrations
-
-node-db-migrate package (https://github.com/db-migrate/node-db-migrate), https://db-migrate.readthedocs.io/en/latest/Getting%20Started/the%20commands/) and others. db-migrate makes use of text scripting. It does not have an easy to use GUI interface that allows scripts to be generated.
-Database components, such as tables, field types, foreign key constraints, indexes, etc. are stored in the component dictionary. Since these are already available, and since Citrus incorporates its own component-based version control system and configuration management system, database migrations are relatively straightforward matter.
-
-Definition of Database Test Data
-Like some existing web frameworks, Citrus can load database schemas and then automatically generate a complete website that allows entry of data into the database, including selection lists populated from foreign key relations.
-
-
-However, unlike most existing frameworks, Citrus can do input validation .....
-allows full integration of program test data with database test data.
+### Definition of Database Test Data
+* Various conventional approaches
+* Like some existing web frameworks, Citrus can load database schemas and then automatically generate a complete website that allows entry of data into the database, including selection lists populated from foreign key relations.
+  * However, unlike most existing frameworks, Citrus can do input validation. This allows full integration of program test data with database test data.
