@@ -9,65 +9,62 @@
 * Julia does not yet have a well developed web framework.
   * Existing web frameworks for other languages are too imperative
 
-Dominant Coding Paradigm
-Imperative
-Declarative
+### Dominant Coding Paradigm
+* Imperative
+* Declarative
 
-Syntactic Elegance
-Poor. JS was literally designed in 10 days. A derivative language called CoffeeScript is sometimes used to try and clean up JavaScript's syntactic and semantic mess.
-Excellent. Julia's syntax is beautiful and rich enough to signal intent to developers, yet simple enough to enable true Scheme-style macros to be written. This is an unusual combination that is very powerful.
+### Syntactic Elegance
+* Poor. JS was literally designed in 10 days. A derivative language called CoffeeScript is sometimes used to try and clean up JavaScript's syntactic and semantic mess.
+* Excellent. Julia's syntax is beautiful and rich enough to signal intent to developers, yet simple enough to enable true Scheme-style macros to be written. This is an unusual combination that is very powerful.
 
-Package Manager
-NPM
-https://www.npmjs.com/
-Pkg (fully integrated into the Julia language)
+### Package Manager
+* NPM https://www.npmjs.com/
+* Pkg (fully integrated into the Julia language)
 
-Number of Publically Available Web-Related Packages
-128,000 +
-(https://www.npmjs.com/search?q=http)
-A few dozen (https://github.com/JuliaWeb)
+### Number of Publically Available Web-Related Packages
+* 128,000 + (https://www.npmjs.com/search?q=http)
+* A few dozen (https://github.com/JuliaWeb)
 
-Mathematical Representation
-MathJAX (https://www.mathjax.org/). Complex to write.
-Simply create a hierarchy of the correct mathematical components in Citrus and the correct symbolism will be laid out.
+### Mathematical Representation
+* MathJAX (https://www.mathjax.org/). Complex to write.
+* Simply create a hierarchy of the correct mathematical components in Citrus and the correct symbolism will be laid out.
 
-Client-side Development
-In JavaScript, but with a completely different set of libraries and tools. Reactive-based development requires additional libraries.
-Can also be written in Julia using the Escher package, which has a comprehensive set of widgets built in. Fully reactive based development.
+### Client-side Development
+* In JavaScript, but with a completely different set of libraries and tools. Reactive-based development requires additional libraries.
+* Can also be written in Julia using the Escher package, which has a comprehensive set of widgets built in. Fully reactive based development.
 
-Client-Server Interaction
-Conventional approaches are typically used here, including page-based request-response processing and AJAX.
-Handled automatically by Escher client-side framework, which allows web browser interfaces to be written entirely in Julia instead of JavaScript.
+### Client-Server Interaction
+* Conventional approaches are typically used here, including page-based request-response processing and AJAX.
+* Handled automatically by Escher client-side framework, which allows web browser interfaces to be written entirely in Julia instead of JavaScript.
 
-Version Control
-External tools, typically git or subversion. None of the tools interprets source text at a semantic level, which makes semantic operations like differencing less useful.
-Completely integrated with the component dictionary and the project dictionaries. Differencing is based on properties and subcomponents of each component and therefore works at the level of semantics and not just at the level of text.
+### Version Control
+* External tools, typically git or subversion. None of the tools interprets source text at a semantic level, which makes semantic operations like differencing less useful.
+* Completely integrated with the component dictionary and the project dictionaries. Differencing is based on properties and subcomponents of each component and therefore works at the level of semantics and not just at the level of text.
 
-Configuration Management
-Not integrated with NodeJS, NPM, or Express. Developers and system administrators use external tools that typically have no integration with development environments.
-Fully integrated with Ansible through a comprehensive collection of Ansible components stored in the component dictionary. This makes web site deployment and upgrades straightforward, since all site component information is directly available to Ansible due to its integration with Citrus. See this page for an example of how this will appear to the user: Main Screen - CitrusPalm.png.
+### Configuration Management
+* Not integrated with NodeJS, NPM, or Express. Developers and system administrators use external tools that typically have no integration with development environments.
+* Fully integrated with Ansible through a comprehensive collection of Ansible components stored in the component dictionary. This makes web site deployment and upgrades straightforward, since all site component information is directly available to Ansible due to its integration with Citrus. See this page for an example of how this will appear to the user: [Main Screen](CitrusPalm.png).
 
-Editing Environment
-Varies. Programmers' editors such as Atom, vim, emacs, and Sublime Text or IDE's such as IntelliJ and NetBeans.
-All editing is done in a web application that is centrally controlled by the parent organization, by a SAAS site, or locally on a developer's machine. Having a centrally controlled website reduces security risks and improves configuration management.
+### Editing Environment
+* Varies. Programmers' editors such as Atom, vim, emacs, and Sublime Text or IDE's such as IntelliJ and NetBeans.
+* All editing is done in a web application that is centrally controlled by the parent organization, by a SAAS site, or locally on a developer's machine. Having a centrally controlled website reduces security risks and improves configuration management.
 
-Automatically Constraining the Component Search Space
-This functionality is often made available in text editors and IDEs. However, the constraints proposed by the tools are often too narrow.
-Citrus will search both the component dictionary and the project dictionary to create a list of all acceptable components. Searches can include any level of component space search.
+### Automatically Constraining the Component Search Space
+* This functionality is often made available in text editors and IDEs. However, the constraints proposed by the tools are often too narrow.
+* Citrus will search both the component dictionary and the project dictionary to create a list of all acceptable components. Searches can include any level of component space search.
 
-Security
-None built in. It's up to each developer on a team to get the security settings correct and to use component versions that do not have security flaws.
-Integrated directly into the component dictionary, which is curated at both the global level by the Citrus team, at organizational levels for those groups that wish it, and at the developer level for working copies in development.
+### Security
+* None built in. It's up to each developer on a team to get the security settings correct and to use component versions that do not have security flaws.
+* Integrated directly into the component dictionary, which is curated at both the global level by the Citrus team, at organizational levels for those groups that wish it, and at the developer level for working copies in development.
 
-Institutional Support
-Very strong (https://nodejs.org/en/foundation/). Overseen by the NodeJS Foundation, which includes Microsoft, IBM, Google, RedHat, Intel, Fidelity Investments, etc.
-Weaker. M.I.T. is ground zero for development efforts and the core language members are based there. This at least gives the language some institutional caché. Julia is a young language and usage is rapidly growing, but still lags far behind JavaScript. Public buy-in from some major institutions would give the language a big boost.
+### Institutional Support
+* [Very strong](https://nodejs.org/en/foundation/). Overseen by the NodeJS Foundation, which includes Microsoft, IBM, Google, RedHat, Intel, Fidelity Investments, etc.
+* Weaker. M.I.T. is ground zero for development efforts and the core language members are based there. This at least gives the language some institutional caché. Julia is a young language and usage is rapidly growing, but still lags far behind JavaScript. Public buy-in from some major institutions would give the language a big boost.
 
-Project Tracking
-Separate tools only. No integration at all.
-Attached as a list directly to components, which minimizes source code cluttering. User name and timestamp tracking is automatic. Can be attached to project level tasks as subtasks for greater management visibility.
-
-All task information about a component type can be accessed by running reports against all instances of that type. This helps managers in assigning tasks and in estimating time required.
+### Project Tracking
+* Separate tools only. No integration at all.
+* Attached as a list directly to components, which minimizes source code cluttering. User name and timestamp tracking is automatic. Can be attached to project level tasks as subtasks for greater management visibility.
+  * All task information about a component type can be accessed by running reports against all instances of that type. This helps managers in assigning tasks and in estimating time required.
 
 Requirements and User Stories
 No framework support. External tools must be used.
