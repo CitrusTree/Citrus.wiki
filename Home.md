@@ -1,4 +1,4 @@
-## Problem
+### Problem
 
 Julia is vastly underutilized as a programming language, both as a systems language and as a web development language. It appears to be stuck in the number crunching ghetto. It needs a great web framework to help it break out.
 Julia has only a minimal web framework at this time: JuliaWeb and Mux.
@@ -20,13 +20,13 @@ Julia has several characteristics that make it ideal for a web development langu
 * Powerful graphics and plotting capabilities.
 * Shared LLVM backends will allow cross-language optimizations
 
-## The Core Idea
+### The Core Idea
 
 Julia's combo of speed, elegant syntax, FP, and macro capability make it unique.
 
 Macros and function inlining plus native speed mean that Julia can generate exceptionally fast code from a declarative model of a system. This lowers developer resistance to using it.
 
-## See Also
+### See Also
 
 [The Data Dictionary](data-dict)
 
