@@ -1,6 +1,8 @@
 Since the site will be declarative, it should be possible for developers to specify almost all of the site using only drag-and-drop components displaying forms, followed by the users filling in the form fields.
 
-Citrus will use the [Escher web UI framework](http://escher-jl.org/) or a more conventional approach such as Bootstrap, depending on whether Escher proves to be a viable option.
+Citrus will use the [Escher web UI framework](http://escher-jl.org/) or a more conventional approach such as [Bootstrap](http://getbootstrap.com/), depending on whether Escher proves to be a viable option.
+
+The following is not fixed.
 
 Using Bootstrap 4 should eliminate some of the need for JS for standard web sites.
 
