@@ -10,3 +10,14 @@ There are two problems with this code.
 Let fix those issues with the following code.
 
 
+Several things are worth noting in the above code.
+
+* Requirements can be added to a Citrus program incrementally and at varying levels of specificity.
+
+* Modifying the code to accommodate these two significant changes was not difficult.
+
+Adding Documentation
+
+Citrus comments can be written in outline mode using semi-colons. One is required, but using two is conventional, as in Julia. Comment nodes can be minimized or hidden with the touch of a button.
+
+Note also that the contents of the ranked-cards-for-straights node were occluded before. This helped to reduce clutter in the program outline.
