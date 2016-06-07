@@ -11,20 +11,20 @@
 
 ## Needs To Be Addressed
 
-There is a need for a way to efficiently create fast, secure, database-backed websites, written in the Julia programming language, that automate support of  organizational standards.
+There is a need for a way to efficiently create fast, secure, database-backed websites, written in the Julia programming language, that automate support of  organizational standards
 
 ## Vision
-* A web application written in Julia initially, then later in itself (Citrus).
+* A web application written in Julia initially, then later in itself (Citrus)
 
 ## Core Principles
 
-* Commit to JSON/BSON as the sole storage format.
+* Commit to JSON/BSON as the sole storage format
 
-* Eat our own dogfood.
+* Eat our own dogfood
 
-  * The fastest way for Citrus developers to learn Citrus and what it needs is for them to use it to develop something.
+  * The fastest way for Citrus developers to learn Citrus and what it needs is for them to use it to develop something
 
-  * Citrus will be rewritten in itself as soon as it's reasonably viable to do so.
+  * Citrus will be rewritten in itself as soon as it's reasonably viable to do so
 
 * Create a Minimum Viable Product in Julia
 
