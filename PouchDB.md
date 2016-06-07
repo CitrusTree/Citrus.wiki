@@ -5,6 +5,10 @@
 
 > [PouchDB](https://pouchdb.com/)
 
-
 PouchDB can interface to Julia using [a PouchDB adapter for Python](https://pouchdb.com/external.html#framework_adapters).
 
+PouchDB is only 46KB gzipped in the browser, and it works with recent versions of Chrome, Firefox, IE, Safari, Opera, and NodeJS.
+
+Being able to edit project deliverables in the browser and then sync them easily with other repositories is central to our vision for Citrus. 
+
+PouchDB comes with an [excellent tutorial](https://pouchdb.com/getting-started.html) that shows how to use it in creating the classic ToDo app.
