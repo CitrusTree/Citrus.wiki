@@ -77,7 +77,8 @@ The power of Julia and Escher can be seen in the following example, which specif
         constant((i, j), clickable(number(board.uncovered[i, j]))) >>> movesᵗ
     gameover = vbox(
             title(2, "Game Over!") |> pad(1em),
-            addinterpreter(_ -> newboard(10, 10), broadcast(button("Start again"))) >>> initial_boardᵗ
+            addinterpreter( _ -> newboard(10, 10),
+                            broadcast(button("Start again"))) >>> initial_boardᵗ
         ) |> pad(1em) |> fillcolor("white")
 
     function showboard{lost}(board::Board{lost})
