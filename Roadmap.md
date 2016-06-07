@@ -11,10 +11,15 @@
 
 
 ## Vision
-
-
+* A web application written in Julia initially, then later in itself (Citrus).
 
 ## Core Principles
+* Commit to a single database.
+* Eat our own dogfood.
+  * Citrus will be written in itself as soon as it's reasonably viable.
+  * A full user interface isn't necessary initially.
+  * Citrus data must be stored in the application as Julia constructs that can be translated to and from BSON
+
 
 ## What Needs to be Done?
 
