@@ -9,9 +9,9 @@
 * Define the requirements for a Minimum Viable Product
 * Sketch an implementation sequence for the MVP
 
-## Needs To Be Addressed
+## Need To Be Addressed
 
-There is a need for a way to efficiently create fast, secure, database-backed websites, written in the Julia programming language, that automate support of  organizational standards
+There is a need for a way to efficiently create fast, secure, database-backed websites, written in the Julia programming language, that automates support of organizational standards across multiple layers of the organization.
 
 ## Vision
 * A web application written in Julia initially, then later in itself (Citrus)
