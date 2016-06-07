@@ -21,9 +21,11 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 * Eat our own dogfood.
 
   * The fastest way for Citrus developers to learn Citrus and what it needs is for them to use it to develop something.
+
   * Citrus will be rewritten in itself as soon as it's reasonably viable to do so.
 
 * Create a Minimum Viable Product
+
   * A full user interface isn't necessary initially.
 
     * Some parts of the MVP can be written using Julia literals, especially when the parts are only written once.
