@@ -12,3 +12,6 @@ PouchDB is only 46KB gzipped in the browser, and it works with recent versions o
 Being able to edit project deliverables in the browser and then sync them easily with other repositories is central to our vision for Citrus. 
 
 PouchDB comes with an [excellent tutorial](https://pouchdb.com/getting-started.html) that shows how to use it in creating the classic ToDo app.
+
+PouchDB also has a CouchDB-compatible server version called [PouchDB-server](https://github.com/pouchdb/pouchdb-server), which runs on NodeJS.
+
