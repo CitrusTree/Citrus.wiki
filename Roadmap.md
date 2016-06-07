@@ -35,6 +35,7 @@ There is a need for a way to efficiently create fast, secure, database-backed we
   * MongoDB 3.2+ with the Wired Tiger DB engine will be the only database usable with the MVP
 
 * MVP Modules
+
   * Database (MongoDB 3.2)
 
   * Database-application interface module
