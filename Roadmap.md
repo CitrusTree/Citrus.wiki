@@ -17,7 +17,9 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 * A web application written in Julia initially, then later in itself (Citrus).
 
 ## Core Principles
+
 * Commit to JSON/BSON as the sole storage format.
+
 * Eat our own dogfood.
 
   * The fastest way for Citrus developers to learn Citrus and what it needs is for them to use it to develop something.
@@ -39,19 +41,18 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
   * The main Citrus screen, but with only the main (property) tabs
 
-    * Do not implement a menu at this time, except as necessary to load and save a project dictionary
+    * Do not implement a menu at this time, except as necessary to load and save a project dictionary.
 
-      * Hard-code the loading and saving of the Citrus project component dictionary
+      * For the MVP, hard-code the loading and saving of the Citrus project component dictionary.
 
   * Web editor for any component
 
+* Initial component set
 
+  * If Escher works as needed, then wrap just those Escher components that will be used in the MVP and no others.
 
+    * If not, use the latest Bootstrap 3.x components
 
+  * 
 
 ## What Needs to be Done?
-
-
-
-### Database
-* The choice of database can impact 
