@@ -66,4 +66,20 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
   * The initial Citrus version must be able to access two or more component databases
    
+* Component List: Both Versions
+
+  * User Interface
+
+    * Text area
+    * Property List
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+    * 
+
+
+
 
