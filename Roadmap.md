@@ -17,11 +17,16 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 * A web application written in Julia initially, then later in itself (Citrus).
 
 ## Core Principles
-* Commit to a single database.
+* Commit to JSON/BSON as the sole storage format.
 * Eat our own dogfood.
-  * Citrus will be written in itself as soon as it's reasonably viable.
+  * The fastest way for Citrus developers to learn Citrus and what it needs is for them to use it to develop something.
+  * Citrus will be rewritten in itself as soon as it's reasonably viable to do so.
+* The Minimum Viable Product
   * A full user interface isn't necessary initially.
-  * Citrus data must be stored in the application as Julia constructs that can be translated to and from BSON
+    * Some parts of the MVP can be written using Julia literals, especially when the parts are only written once.
+
+
+
 
 
 ## What Needs to be Done?
