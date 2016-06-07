@@ -1,6 +1,6 @@
 The following is an (incorrect) implementation of a Citrus procedure to evaluate a poker hand for the best possible straight.
 
-![](Citrus/straight01.png)
+![](CitrusTree/Citrus/straight01.png)
 
 There are two problems with this code.
 
