@@ -59,3 +59,6 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
 * Create an Initial Version In Citrus Using the MVP
 
+  * Same as the MVP, but written in Citrus
+
+  * Wrap all component-like objects as Citrus components
