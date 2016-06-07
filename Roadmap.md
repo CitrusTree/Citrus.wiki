@@ -34,6 +34,8 @@ There is a need for a way to efficiently create fast, secure, database-backed we
   * Database (MongoDB 3.2)
   * Database-application interface module
   * The main Citrus screen, but with only the main (property) tabs
+    * Do not implement a menu at this time, except as necessary to load and save a project dictionary
+      * Hard-code the loading and saving of the Citrus project component dictionary
   * Web editor for any component
 
 
