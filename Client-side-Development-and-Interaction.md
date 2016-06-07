@@ -1,7 +1,8 @@
 Citrus will use the Escher Web UI framework (http://escher-jl.org/) to generate client-side HTML, CSS, and JavaScript. Coding for all of those languages is done entirely in Julia. Escher is:
 
 * A web server for 2016. Escher's built-in web server allows you to create interactive UIs with very little code. It takes care of messaging between Julia and the browser under-the-hood. It can also hot-load code: you can see your UI evolve as you save your changes to it.
-* A rich functional library of UI components. the built-in library functions support Markdown, Signal widgets, TeX-style Layouts, Styling, TeX, Code, Behaviors, Tabs, Menus, Slideshows, Plots (via Gadfly, Vega, VegaLite) and Vector Graphics (via Compose) –everything a Julia programmer would need to effectively visualize data or to create user-facing GUIs. The API comprehensively covers features from HTML and CSS, and also provides advanced features. Its user merely needs to know how to write code in Julia.
+* A rich functional library of UI components. the built-in library functions support Markdown, Signal widgets, TeX-style Layouts, Styling, TeX, Code, Behaviors, Tabs, Menus, Slideshows, Plots (via Gadfly, Vega, VegaLite) and Vector Graphics (via Compose) –everything a Julia programmer would need to effectively visualize data or to create user-facing GUIs.
+* The API comprehensively covers features from HTML and CSS, and also provides advanced features. Its user merely needs to know how to write code in Julia.
 
 Escher functionality is based on the Web Components Standard. The key facility of the Web Components spec is that it gives developers the ability to create their own custom HTML elements which can have pre-defined behavior which can interact with its parent / sibling / child elements.  [ https://github.com/shashi/Escher.jl ]
 
@@ -68,25 +69,27 @@ The power of Julia and Escher can be seen in the following example, which specif
     
     tile(board::Board{true}, i, j) =
         board.mines[i, j] ? mine : number(board.uncovered[i, j])
-tile(board, i, j) =
-     constant((i, j), clickable(number(board.uncovered[i, j]))) >>> movesᵗ
-gameover = vbox(
-        title(2, "Game Over!") |> pad(1em),
-        addinterpreter(_ -> newboard(10, 10), broadcast(button("Start again"))) >>> initial_boardᵗ
-    ) |> pad(1em) |> fillcolor("white")
-function showboard{lost}(board::Board{lost})
-    m, n = size(board.mines)
-    b = hbox([vbox([tile(board, i, j) for j in 1:m]) for i in 1:n])
-    lost ? inset(Escher.middle, b, gameover) : b
-end
-function main(window)
-    push!(window.assets, "widgets")
-    map(boardᵗ) do board
-        vbox(
-           vskip(2em),
-           title(3, "minesweeper"),
-           vskip(2em),
-           showboard(board),
-        ) |> packacross(center)
+    tile(board, i, j) =
+        constant((i, j), clickable(number(board.uncovered[i, j]))) >>> movesᵗ
+    gameover = vbox(
+            title(2, "Game Over!") |> pad(1em),
+            addinterpreter(_ -> newboard(10, 10), broadcast(button("Start again"))) >>> initial_boardᵗ
+        ) |> pad(1em) |> fillcolor("white")
+
+    function showboard{lost}(board::Board{lost})
+        m, n = size(board.mines)
+        b = hbox([vbox([tile(board, i, j) for j in 1:m]) for i in 1:n])
+        lost ? inset(Escher.middle, b, gameover) : b
     end
-end
+
+    function main(window)
+        push!(window.assets, "widgets")
+        map(boardᵗ) do board
+            vbox(
+               vskip(2em),
+               title(3, "minesweeper"),
+               vskip(2em),
+               showboard(board),
+            ) |> packacross(center)
+        end
+    end
