@@ -30,9 +30,9 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
   * A full user interface isn't necessary initially.
 
-    * Some parts of the MVP can be written using Julia literals, especially when the parts are only written once.
+    * Some parts of the MVP can be written using Julia literals, especially when the parts are only written once
 
-  * MongoDB 3.2+ with the Wired Tiger DB engine will be the only database usable with the MVP.
+  * MongoDB 3.2+ with the Wired Tiger DB engine will be the only database usable with the MVP
 
 * MVP Modules
   * Database (MongoDB 3.2)
@@ -41,19 +41,19 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
   * The main Citrus screen, but with only the main (property) tabs
 
-    * Do not implement a menu at this time, except as necessary to load and save a project dictionary.
+    * Do not implement a menu at this time, except as necessary to load and save a project dictionary
 
-      * For the MVP, hard-code the loading and saving of the Citrus project component dictionary.
+      * For the MVP, hard-code the loading and saving of the Citrus project component dictionary
 
   * Web editor for any component
 
 * Initial component set
 
-  * If Escher works as needed, then wrap just those Escher components that will be used in the MVP and no others.
+  * If Escher works as needed, then wrap just those Escher components that will be used in the MVP and no others
 
     * If not, use the latest Bootstrap 3.x components
 
-  * Wrap any components that were used to create the initial application in Julia and that were specified more than once.
+  * Wrap any components that were used to create the initial application in Julia and that were specified more than once
 
   * Add a "Julia literal" component that will allow 
 
@@ -62,3 +62,5 @@ There is a need for a way to efficiently create fast, secure, database-backed we
   * Same as the MVP, but written in Citrus
 
   * Wrap all component-like objects as Citrus components
+
+  * The initial Citrus version must be able to access two or more databases
