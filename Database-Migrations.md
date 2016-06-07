@@ -1,0 +1,3 @@
+Database components, such as tables, field types, foreign key constraints, indexes, etc. can be stored in the component dictionary (CD). Adding them to the CD can be as simple as point Citrus at an DBMS and telling it to import the databases selected from all DBs stored in the system.
+
+Since these are already available, and since Citrus incorporates its own component-based version control system and configuration management system, database migrations are relatively straightforward matter.
