@@ -17,7 +17,9 @@ The power of Julia and Escher can be seen in the following example, which specif
 
     using Colors
     using Lazy
+    
     #### Model ####
+    
     @defonce immutable Board{lost}
         uncovered::AbstractMatrix
         mines::AbstractMatrix
@@ -35,6 +37,7 @@ The power of Julia and Escher can be seen in the following example, which specif
     end
 
     ### Update ###
+
     next(board::Board{true}, move) = board
 
     function next(board, move)
@@ -59,6 +62,7 @@ The power of Julia and Escher can be seen in the following example, which specif
     )
 
     ### View ###
+
     colors = ["#fff", colormap("reds", 7)]
     box(content, color) =
         inset(Escher.middle,
