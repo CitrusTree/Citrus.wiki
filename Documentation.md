@@ -1,0 +1,1 @@
+CP dramatically improves the documentation process by allowing developers to add documentation in component instances, rather than in source code directly or in separate documents.
