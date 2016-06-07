@@ -26,7 +26,7 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
   * Citrus will be rewritten in itself as soon as it's reasonably viable to do so.
 
-* Create a Minimum Viable Product
+* Create a Minimum Viable Product in Julia
 
   * A full user interface isn't necessary initially.
 
@@ -53,6 +53,9 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 
     * If not, use the latest Bootstrap 3.x components
 
-  * 
+  * Wrap any components that were used to create the initial application in Julia and that were specified more than once.
 
-## What Needs to be Done?
+  * Add a "Julia literal" component that will allow 
+
+* Create an Initial Version In Citrus Using the MVP
+
