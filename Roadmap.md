@@ -19,11 +19,22 @@ There is a need for a way to efficiently create fast, secure, database-backed we
 ## Core Principles
 * Commit to JSON/BSON as the sole storage format.
 * Eat our own dogfood.
+
   * The fastest way for Citrus developers to learn Citrus and what it needs is for them to use it to develop something.
   * Citrus will be rewritten in itself as soon as it's reasonably viable to do so.
-* The Minimum Viable Product
+
+* Create a Minimum Viable Product
   * A full user interface isn't necessary initially.
+
     * Some parts of the MVP can be written using Julia literals, especially when the parts are only written once.
+
+  * MongoDB 3.2+ with the Wired Tiger DB engine will be the only database usable with the MVP.
+
+* MVP Modules
+  * Database (MongoDB 3.2)
+  * Database-application interface module
+  * The main Citrus screen, but with only the main (property) tabs
+  * Web editor for any component
 
 
 
