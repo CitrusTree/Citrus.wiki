@@ -16,8 +16,13 @@ Several things are worth noting in the above code.
 
 * Modifying the code to accommodate these two significant changes was not difficult.
 
-Adding Documentation
+### Adding Documentation
 
 Citrus comments can be written in outline mode using semi-colons. One is required, but using two is conventional, as in Julia. Comment nodes can be minimized or hidden with the touch of a button.
 
 Note also that the contents of the ranked-cards-for-straights node were occluded before. This helped to reduce clutter in the program outline.
+
+### Adding Test Cases
+
+Let's add some test cases to check on ourselves. These can be added anywhere in the program and then displayed as a whole in a separate "Test cases" display screen. This shows off one of Citrus' great strengths: it separates the program specification process from the deliverable display process. Test cases can be added anywhere in the component graph, stored in the component dictionary, and then gathered together and displayed using reporting tools built into Citrus.
+
