@@ -3,7 +3,7 @@
 > * Component-based architecture using Polymer and web components.
 > * Responsive design using the app layout components.
 > * Modular routing using the <app-route> elements.
-> * Localization with <app-localize-behavior>.
+> * Localization with ```<app-localize-behavior>```.
 > * Turnkey support for local storage with app storage elements.
 > * Offline caching as a progressive enhancement, using service workers.
 > * Build tooling to support serving your app multiple ways: unbundled for delivery over HTTP/2 with server push, and bundled for delivery over HTTP/1.
