@@ -5,4 +5,5 @@
 > * It doesn’t affect queries which explicitly do a single value equality match on all fields used in the index key.
 > * It doesn’t affect queries that use indexes whose fields are never modified after the document is originally inserted.
 > * But any other kind of MongoDB query can fail to include all the matching documents!
+> 
 > [MongoDB queries don’t always return all matching documents!](https://news.ycombinator.com/item?id=11857674)
