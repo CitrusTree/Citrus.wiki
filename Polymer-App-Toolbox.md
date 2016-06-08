@@ -1,8 +1,8 @@
 > [Polymer App Toolbox](https://www.polymer-project.org/1.0/toolbox/) is a collection of components, tools and templates for building Progressive Web Apps with Polymer. App Toolbox features:
 
 > * Component-based architecture using Polymer and web components.
-> * Responsive design using the app layout components.
-> * Modular routing using the <app-route> elements.
+> * Responsive design using the [app layout components](https://elements.polymer-project.org/elements/app-layout).
+> * Modular routing using the ```<app-route>``` elements.
 > * Localization with ```<app-localize-behavior>```.
 > * Turnkey support for local storage with app storage elements.
 > * Offline caching as a progressive enhancement, using service workers.
