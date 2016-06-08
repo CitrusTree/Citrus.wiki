@@ -19,3 +19,6 @@ PouchDB also has a CouchDB-compatible server version called [PouchDB-server](htt
 
 "pouchdb-server currently supports an experimental version of CouchDB's Fauxton. Fauxton, the successor to CouchDB's original Futon, is a simple web UI for interacting with your databases. With your server running, navigate to /_utils to check it out!" [See here for more.](https://github.com/pouchdb/pouchdb-server#fauxton)
 
+Polymer Component for PouchDB
+
+> "The Polymer app-pouchdb component contains elements for PouchDB document access, database querying, synchronization across local and remote databases and even user authentication with a remote CouchDB instance. Since PouchDB can automatically synchronize data with a local IndexedDB database, it has never been easier to add offline-first data access to your progressive web app."
