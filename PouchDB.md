@@ -21,4 +21,4 @@ PouchDB also has a CouchDB-compatible server version called [PouchDB-server](htt
 
 Polymer Component for PouchDB
 
-> "The Polymer app-pouchdb component contains elements for PouchDB document access, database querying, synchronization across local and remote databases and even user authentication with a remote CouchDB instance. Since PouchDB can automatically synchronize data with a local IndexedDB database, it has never been easier to add offline-first data access to your progressive web app."
+> "The [Polymer app-pouchdb component](https://www.polymer-project.org/1.0/toolbox/app-storage) contains elements for PouchDB document access, database querying, synchronization across local and remote databases and even user authentication with a remote CouchDB instance. Since PouchDB can automatically synchronize data with a local IndexedDB database, it has never been easier to add offline-first data access to your progressive web app."
