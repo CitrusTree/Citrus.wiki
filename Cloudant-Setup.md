@@ -6,3 +6,6 @@ Load CLoudant data into Excel:
 
 https://developer.ibm.com/clouddataservices/docs/dashdb/analyze/integrate-dashdb-with-excel/
 
+Generating SQL Reports from a NoSQL Database:
+
+http://www.ibm.com/developerworks/analytics/library/ba-create-sql-reports-from-nosql-database-bluemix-trs/index.html?ca=drs-
