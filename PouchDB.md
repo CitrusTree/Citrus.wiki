@@ -15,7 +15,7 @@ PouchDB comes with an [excellent tutorial](https://pouchdb.com/getting-started.h
 
 PouchDB also has a CouchDB-compatible server version called [PouchDB-server](https://github.com/pouchdb/pouchdb-server), which runs on NodeJS.
 
-### [Easy User Authentication For PouchDB](https://github.com/nolanlawson/pouchdb-authentication)
+#### [Easy User Authentication For PouchDB](https://github.com/nolanlawson/pouchdb-authentication)
 
 #### Fauxton
 
