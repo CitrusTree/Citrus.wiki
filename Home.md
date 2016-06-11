@@ -31,3 +31,5 @@ Macros and function inlining plus native speed mean that Julia can generate exce
 [The Data Dictionary](data-dict)
 
 [The Presentation Model](Presentation-Model)
+
+[About the Name](https://github.com/CitrusTree/Citrus/wiki/About-the-Name)
