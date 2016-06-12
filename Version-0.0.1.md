@@ -1,5 +1,5 @@
 * Chrome browser latest
-* Escher form example code slightly modified to be more Citrus-like
-* Latest PouchDB running in Chrome.
-* Use the Polymer element that talks to PouchDB
-* Run it in the Escher web server.
+* Polymer form example code slightly modified to be more Citrus-like
+* Add the latest PouchDB running in Chrome.
+* Add the PouchDB Polymer element to the form.
+* Run it in the Polymer web server.
