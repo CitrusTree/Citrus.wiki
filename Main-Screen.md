@@ -1,1 +1,1 @@
-![Main Citrus Screen](CitrusTree/Citrus/main-citrus-screen.png)
+![Main Citrus Screen](Citrus/main-citrus-screen.png)
