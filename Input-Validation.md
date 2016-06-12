@@ -1,6 +1,6 @@
 Input validation can take a number of forms:
 
-* Constrained choice: The user can only enter allowed values
+* Constrained choice: The user can only enter allowed values:
 
   * slider
 
