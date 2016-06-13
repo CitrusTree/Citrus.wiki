@@ -36,7 +36,11 @@ The bad news: "pouchdb-server currently supports an experimental version of Couc
 
 Since Citrus will be used to write production systems, we want to avoid anything that is "experimental". This rules out PouchDB-server for most of our use cases, though it may still be an option in some cases.
 
-##### CouchDB #####
+##### [CouchDB](http://couchdb.apache.org/) #####
 
-Citrus will use CouchDB by default.
+Citrus will use CouchDB by default. CouchDB is FOSS software that can be hosted on onsite servers. CouchDB can be used instead of or in addition to cloud-based servers such as Cloudant and CouchBase.
+
+"CouchDB is a database that completely embraces the web. Store your data with JSON documents. Access your documents and query your indexes with your web browser, via HTTP. Index, combine, and transform your documents with JavaScript. CouchDB works well with modern web and mobile apps. You can even serve web apps directly out of CouchDB. And you can distribute your data, or your apps, efficiently using CouchDB’s incremental replication. CouchDB supports master-master setups with automatic conflict detection.
+
+CouchDB comes with a suite of features, such as on-the-fly document transformation and real-time change notifications, that makes web app development a breeze. It even comes with an easy to use web administration console. You guessed it, served up directly out of CouchDB! We care a lot about distributed scaling. CouchDB is highly available and partition tolerant, but is also eventually consistent. And we care a lot about your data. CouchDB has a fault-tolerant storage engine that puts the safety of your data first."
 
