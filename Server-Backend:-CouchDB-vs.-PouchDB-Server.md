@@ -6,11 +6,16 @@ PouchDB *requires* a CouchDB-compatible API to communicate with. This constraint
 
 * CouchBase
 
-* PouchDB-server
-
+* PouchDB-serve
 * CouchDB
 
-##### Cloudant #####
+##### [Cloudant](https://cloudant.com/) #####
+
+Cloud-based storage with a CouchDB-compatible interface, from an IBM subsidiary.
+
+Customers include Microsoft, IBM, Adobe, Samsung, DHL, Expedia, Pearson, and Akamai.
+
+For an extra charge, users can obtain access to IBM's full suite of reporting, analytics, and data management tools.
 
 ##### CouchBase #####
 
