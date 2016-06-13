@@ -28,7 +28,7 @@ Customers include GE, LinkedIn, Marriott, PayPal, Cox Automotive, eBay, Gannett,
 
 "See how Amadeus achieved 2.6M operations per second after replacing MySQL and memcached."
 
-##### PouchDB-server #####
+##### [PouchDB-server](https://github.com/pouchdb/pouchdb-server) #####
 
 The good news: "pouchdb-server is a simple Node.js server that presents a simple REST API, which mimics that of CouchDB, on top of PouchDB. Among other things, this allows users to replicate IndexedDB stores to LevelDB, or to spin up a quick and dirty drop-in replacement for CouchDB to get things moving quickly."
 
