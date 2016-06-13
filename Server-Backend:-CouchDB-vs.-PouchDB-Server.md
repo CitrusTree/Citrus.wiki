@@ -10,13 +10,13 @@ PouchDB *requires* a CouchDB-compatible API to communicate with. This constraint
 
 * CouchDB
 
-##### Cloudant
+##### Cloudant #####
 
-##### CouchBase
+##### CouchBase #####
 
-##### PouchDB-server
+##### PouchDB-server #####
 
-##### CouchDB
+##### CouchDB #####
 
 Citrus will use CouchDB by default.
 
