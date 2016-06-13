@@ -10,7 +10,7 @@ Completely integrated with the component dictionary and the project dictionaries
 The Citrus version control is distributed. With Citrus, every developer, team, project, business unit and organization will have a separate component dictionary, each with the components appropriate to their place in the organization. This layered structure allows component scope to be right-sized in organizations. See the discussion of Security for more details.
 Finally, the version control history of each node is included with that node, right in Citrus.
 
-##### [PouchDB Full Sync](https://github.com/nolanlawson/pouchdb-full-sync) #####
+##### [Implementing a VCS or a Wiki using PouchDB Full Sync](https://github.com/nolanlawson/pouchdb-full-sync) #####
 
 > "Fully replicate two PouchDB or CouchDB databases, while preserving absolutely all document history and conflicts.
 
