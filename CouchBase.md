@@ -1,6 +1,9 @@
 
 ##### [CouchBase Security](http://developer.couchbase.com/documentation/server/current/security/security-intro.html) #####
 
+##### [Comparison of CouchBase Editions](http://developer.couchbase.com/documentation/server/4.1/introduction/editions.html) #####
+
+
 
 [Performance vs. MongoDB and Cassandra](http://www.couchbase.com/nosql-resources/presentations/benchmarking-couchbase%5B2%5D.html)
 
