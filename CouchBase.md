@@ -3,6 +3,7 @@
 
 [At-Rest Data Encryption in CouchBase](http://developer.couchbase.com/documentation/server/4.1/security/security-data-encryption.html)
 
+[Vormetric Webinar on security](https://www.brighttalk.com/webcast/13525/194859)
 
 ##### [Comparison of CouchBase Editions](http://developer.couchbase.com/documentation/server/4.1/introduction/editions.html) #####
 
