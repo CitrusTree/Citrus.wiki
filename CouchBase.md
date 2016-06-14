@@ -7,7 +7,9 @@
 
 ##### [Comparison of CouchBase Editions](http://developer.couchbase.com/documentation/server/4.1/introduction/editions.html) #####
 
+##### Powerful query language #####
 
+> Couchbase Server can be queried by using N1QL, an expressive, powerful, and complete SQL dialect for querying, transforming, and manipulating JSON data. As SQL, it’s immediately familiar to developers, who can quickly get started developing rich applications. Unlike other NoSQL databases, Couchbase supports JOIN operations, which enables a wide range of data models. To help users develop rich applications with agility, N1QL is supported by a rich index infrastructure and also has extensions that allow it to handle heterogeneous documents with nested structures. N1QL is accessible to a full range of tools for analytics and data integration via JDBC and ODBC, such as Microsoft Excel, Tableau.
 
 [Performance vs. MongoDB and Cassandra](http://www.couchbase.com/nosql-resources/presentations/benchmarking-couchbase%5B2%5D.html)
 
