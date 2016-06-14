@@ -25,7 +25,10 @@ The focus here will be on those technologies that will be used to create the ini
   * JavaScript code generation will then simply amount to calling the underlying form (for functions and special forms) or generating JavaScript (for macro forms)
 
 
-* [CouchBase: Database](https://github.com/CitrusTree/Citrus/wiki/CouchBase)
+* [CouchBase: Server-Side Database](https://github.com/CitrusTree/Citrus/wiki/CouchBase)
+
+
+* [*PouchDB:*](https://pouchdb.com/) Client-Side Database
 
 
 * [*N1QL*](http://query.pub.couchbase.com/tutorial/#index): Database Query and Modification Language for CouchBase
