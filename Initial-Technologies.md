@@ -16,7 +16,7 @@ The focus here will be on those technologies that will be used to create the ini
   * Major buy in among scientific and engineering groups
 
 
-* *Sibilant:* Client-side code generation language
+* [*Sibilant:*](https://sibilant.org/) Client-side code generation language
 
   * A Lisp for JavaScript under active expansion
 
