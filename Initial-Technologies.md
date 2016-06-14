@@ -5,7 +5,7 @@ This is a work-in-progress. This list will be revised as new FOSS libraries are 
 The focus here will be on those technologies that will be used to create the initial releases, including and especially the MVP.
 
 
-* *Julia:* Server-side programming language
+* [*Julia:*](http://julialang.org/) Server-side programming language
 
   * Has full macro capabilities that make it easy to generate code.
 
@@ -38,10 +38,10 @@ The focus here will be on those technologies that will be used to create the ini
   * This will provide the SSL/TLS capabilities that are not built into the FOSS version of CouchBase
 
 
-* [Polymer Web Components](https://www.polymer-project.org/1.0/)
+* [*Polymer Web Components*](https://www.polymer-project.org/1.0/)
 
 
-* [Chrome:](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
+* [*Chrome:*](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
   * The most advanced browser on the market today
 
