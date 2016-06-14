@@ -16,15 +16,6 @@ The focus here will be on those technologies that will be used to create the ini
   * Major buy in among scientific and engineering groups
 
 
-* [*Sibilant:*](https://sibilant.org/) Client-side code generation language
-
-  * A Lisp for JavaScript under active expansion
-
-  * Each client-side Citrus component will have a corresponding Sibilant form
-
-  * JavaScript code generation will then simply amount to calling the underlying form (for functions and special forms) or generating JavaScript (for macro forms)
-
-
 * [CouchBase: Server-Side Database](https://github.com/CitrusTree/Citrus/wiki/CouchBase)
 
 
@@ -65,6 +56,9 @@ The focus here will be on those technologies that will be used to create the ini
 
   * SSEs are a technique whereby servers can initiate data transmission to browser clients. Once an initial connection has been established, an event stream remains open until closed by the client. SSEs are sent over traditional HTTP and have a variety of features that WebSockets lack by design such as automatic reconnection, event IDs, and the ability to send arbitrary events.
 
+* [Data transport (XML, JSON and Ajax)]
+
+  * Requests to the server typically result in either raw data (e.g., XML or JSON), or new HTML being returned. In the case where HTML is returned by the server, JavaScript on the client updates a partial area of the DOM (Document Object Model). When raw data is returned, often a client-side JavaScript process (and in the case of JSON, a template) is used to translate the raw data into HTML, which is then used to update a partial area of the DOM.
 
 ##### Putting the Pieces Together #####
 
