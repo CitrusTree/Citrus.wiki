@@ -57,3 +57,11 @@ The focus here will be on those technologies that will be used to create the ini
 
 * [*HTTPS*](https://tools.ietf.org/html/rfc2818): Secure network communications
 
+
+##### Putting the Pieces Together #####
+
+The Citrus application is intended to generate Rich Internet Applications (RIAs). This type of web application gives the best user experience and reduces network bandwidth, which is especially useful when the client and server are geographically separate.
+
+To reduce costs, Citrus will be built around the Community Edition of CouchBase. Users are of course free to upgrade to CouchBase Enterprise Edition. This highlights one of the advantages of CouchBase over other CouchDB-compatible databases (CCDs): it comes in a FOSS edition, a Community Edition, and a commercial Enterprise Edition. None of the other CCDs have this range of options.
+
+Database access with CouchBase will be done using N1QL, a powerful query language not available with the CCDs.
