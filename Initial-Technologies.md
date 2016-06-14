@@ -41,7 +41,7 @@ The focus here will be on those technologies that will be used to create the ini
 * [Polymer Web Components](https://www.polymer-project.org/1.0/)
 
 
-* Chrome: Web Browser
+* [Chrome:](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
   * The most advanced browser on the market today
 
