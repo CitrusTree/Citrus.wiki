@@ -47,6 +47,7 @@ The focus here will be on those technologies that will be used to create the ini
 
 * [*app-pouchdb:*](https://github.com/PolymerElements/app-pouchdb) Polymer Element for Working With PouchDB
 
+* [jQuery:](https://jquery.com/) JavaScript Utilities
 
 * [*Chrome:*](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
@@ -60,8 +61,10 @@ The focus here will be on those technologies that will be used to create the ini
 
 ##### Putting the Pieces Together #####
 
-The Citrus application is intended to generate Rich Internet Applications (RIAs). This type of web application gives the best user experience and reduces network bandwidth, which is especially useful when the client and server are geographically separate.
+The Citrus application is intended to generate Single-Page (Web) Applications (SPAs). This type of web application gives a faster, more responsive user experience and reduces network bandwidth (since non-data components are typically loaded only once), which is especially useful when the client and server are geographically separate.
 
-To reduce costs, Citrus will be built around the Community Edition of CouchBase. Users are of course free to upgrade to CouchBase Enterprise Edition. This highlights one of the advantages of CouchBase over other CouchDB-compatible databases (CCDs): it comes in a FOSS edition, a Community Edition, and a commercial Enterprise Edition. None of the other CCDs have this range of options.
+Citrus will be built around the Community Edition of CouchBase, although users are free to upgrade to CouchBase Enterprise Edition. This highlights one of the advantages of CouchBase over other CouchDB-compatible databases (CCDs): it comes in a FOSS edition, a Community Edition, and a commercial Enterprise Edition. None of the other CCDs have this range of licensing  options.
 
-Database access with CouchBase will be done using N1QL, a powerful query language not available with the CCDs.
+Database access with CouchBase will be done using N1QL, a powerful query language not available with the CCDs. This greatly simplifies database querying and manipulation.
+
+CouchBase databases will typically sit behind nginx web servers. This will provide security and web access for both users and admins.
