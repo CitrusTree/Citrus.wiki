@@ -33,7 +33,7 @@ The focus here will be on those technologies that will be used to create the ini
   * The most powerful query language for CouchBase and possibly for NoSQL databases
 
 
-* nginx: Web Server
+* [nginx:*](http://nginx.org/) Web Server
 
   * This will provide the SSL/TLS capabilities that are not built into the FOSS version of CouchBase
 
