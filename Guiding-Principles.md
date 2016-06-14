@@ -23,7 +23,7 @@ Users buy FOSS products just as they buy commercial products. They simply pay fo
 
 ##### Dogfood Is Delicious #####
 
-The most important users of any software development product are the software product's developers. Yum.
+The most important users of any software development product are the software product's developers. The feedback loop inside a developer's head is a lot shorter than the loop to and then from a user. Why yes, this mystery meat tastes great.
 
 
 ##### Enthusiasm Counts. A Lot. #####
