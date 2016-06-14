@@ -37,6 +37,7 @@ Newton was wrong. Momemtum != m * a.
 
 Momentum = f( Perceived-speed-of-visible-progress )
 
+Perceived-speed-of-visible-progress depends mostly on the first time a feature is added, rather than being added multiple times for, say, different backends. In other words, the law of diminishing returns applies to software feature sets.
 
 ##### Pick One of Each to Start With and Expand Later As Needed #####
 
