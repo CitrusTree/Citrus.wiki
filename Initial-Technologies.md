@@ -32,7 +32,17 @@ The focus here will be on those technologies that will be used to create the ini
 
   * The most powerful query language for CouchBase and possibly for NoSQL databases
 
+
 * nginx: Web Server
 
   * This will provide the SSL/TLS capabilities that are not built into the FOSS version of CouchBase
 
+
+* [Polymer Web Components](https://www.polymer-project.org/1.0/)
+
+
+* Chrome: Web Browser
+
+  * The most advanced browser on the market today
+
+  * Google is the creator of the Polymer web component technology
