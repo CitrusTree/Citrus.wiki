@@ -30,6 +30,7 @@ The focus here will be on those technologies that will be used to create the ini
 
 * [*PouchDB:*](https://pouchdb.com/) Client-Side Database
 
+  * Syncs easily with CouchBase and any other CouchDB-compatible database service
 
 * [*N1QL*](http://query.pub.couchbase.com/tutorial/#index): Database Query and Modification Language for CouchBase
 
