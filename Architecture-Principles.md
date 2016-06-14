@@ -8,6 +8,8 @@ The following principles will be used to guide the initial design, development, 
 
 * Source code is freely available for security checks and for critical changes, if needed
 
+* An important "philosophical" consideration for some users
+
 ##### If You Build It, They Won't Come #####
 
 Just because it's free, doesn't mean it doesn't need to be marketed. As with commercial products, a target market needs to be identified, use cases described, and (most importantly) users listened to. Users buy FOSS products just as they buy commercial products. They simply pay for them with time and energy instead of time, energy, and money.
