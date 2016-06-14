@@ -39,6 +39,7 @@ Momentum = f( Perceived-speed-of-visible-progress )
 
 Perceived-speed-of-visible-progress depends mostly on the first time a feature is added, rather than being added multiple times for, say, different backends. In other words, the law of diminishing returns applies to software feature sets.
 
+
 ##### Pick One of Each to Start With and Expand Later As Needed #####
 
 Browsers, database backends, database adapters, authentication libraries, configuration management frameworks, web display technologies, server programming languages. There is more than one of each of these and at least one client or developer will want to use their favorite. Since resources are limited, we must pick one and only one of each to get started. This approach:
