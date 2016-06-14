@@ -1,7 +1,7 @@
 
 ##### [CouchBase Security](http://developer.couchbase.com/documentation/server/current/security/security-intro.html) #####
 
-[At-Rest Data encryption in CouchBase](http://developer.couchbase.com/documentation/server/4.1/security/security-data-encryption.html)
+[At-Rest Data Encryption in CouchBase](http://developer.couchbase.com/documentation/server/4.1/security/security-data-encryption.html)
 
 
 ##### [Comparison of CouchBase Editions](http://developer.couchbase.com/documentation/server/4.1/introduction/editions.html) #####
