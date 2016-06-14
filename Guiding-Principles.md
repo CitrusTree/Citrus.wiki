@@ -45,7 +45,7 @@ Browsers, database backends, database adapters, authentication libraries, config
 
 * Reduces workload
 
-* Speeds up dogfooding, since developers have * something* to work with. This will flush out requirements more rapidly.
+* Speeds up dogfooding, since developers have *something* to work with. This will flush out requirements more rapidly.
 
 * Builds enthusiasm faster, since developers and users can see *something* working in more functional areas, even if it isn't their favorite
 
