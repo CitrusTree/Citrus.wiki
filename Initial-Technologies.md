@@ -28,7 +28,7 @@ The focus here will be on those technologies that will be used to create the ini
 * [CouchBase: Database](https://github.com/CitrusTree/Citrus/wiki/CouchBase)
 
 
-* [*N1QL*](http://query.pub.couchbase.com/tutorial/#1): Database Query and Modification Language for CouchBase
+* [*N1QL*](http://query.pub.couchbase.com/tutorial/#index): Database Query and Modification Language for CouchBase
 
   * The most powerful query language for CouchBase and possibly for NoSQL databases
 
