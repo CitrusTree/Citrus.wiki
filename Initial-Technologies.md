@@ -5,7 +5,7 @@ This is a work-in-progress. This list will be revised as new FOSS libraries are 
 The focus here will be on those technologies that will be used to create the initial releases, including and especially the MVP.
 
 
-* Julia: Server-side programming language
+* *Julia:* Server-side programming language
 
   * Has full macro capabilities that make it easy to generate code.
 
@@ -16,7 +16,7 @@ The focus here will be on those technologies that will be used to create the ini
   * Major buy in among scientific and engineering groups
 
 
-* Sibilant: Client-side code generation language
+* *Sibilant:* Client-side code generation language
 
   * A Lisp for JavaScript under active expansion
 
