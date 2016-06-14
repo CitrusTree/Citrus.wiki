@@ -32,6 +32,7 @@ The focus here will be on those technologies that will be used to create the ini
 
   * Syncs easily with CouchBase and any other CouchDB-compatible database service
 
+
 * [*N1QL*](http://query.pub.couchbase.com/tutorial/#index): Database Query and Modification Language for CouchBase
 
   * The most powerful query language for CouchBase and possibly for NoSQL databases
@@ -50,3 +51,7 @@ The focus here will be on those technologies that will be used to create the ini
   * The most advanced browser on the market today
 
   * Google is the creator of the Polymer web component technology
+
+
+* HTTPS: Secure network communications
+
