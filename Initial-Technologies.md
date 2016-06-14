@@ -45,6 +45,7 @@ The focus here will be on those technologies that will be used to create the ini
 
 * [*Polymer Web Components*](https://www.polymer-project.org/1.0/)
 
+* [*app-pouchdb:*](https://github.com/PolymerElements/app-pouchdb) Polymer Element for Working With PouchDB
 
 * [*Chrome:*](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
