@@ -53,5 +53,5 @@ The focus here will be on those technologies that will be used to create the ini
   * Google is the creator of the Polymer web component technology
 
 
-* HTTPS: Secure network communications
+* [*HTTPS*](https://tools.ietf.org/html/rfc2818): Secure network communications
 
