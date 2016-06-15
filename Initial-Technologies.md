@@ -60,9 +60,14 @@ The focus here will be on those technologies that will be used to create the ini
 
   * SSEs are a technique whereby servers can initiate data transmission to browser clients. Once an initial connection has been established, an event stream remains open until closed by the client. SSEs are sent over traditional HTTP and have a variety of features that WebSockets lack by design such as automatic reconnection, event IDs, and the ability to send arbitrary events.
 
-* [Data transport (XML, JSON and Ajax)]
+* [Virtual DOM](https://github.com/shashi/Patchwork.jl)
 
-  * Requests to the server typically result in either raw data (e.g., XML or JSON), or new HTML being returned. In the case where HTML is returned by the server, JavaScript on the client updates a partial area of the DOM (Document Object Model). When raw data is returned, often a client-side JavaScript process (and in the case of JSON, a template) is used to translate the raw data into HTML, which is then used to update a partial area of the DOM.
+  * Escher uses the Patchwork virtual DOM to construct web UIs. Patchwork works by constructing and maintaining a virtual DOM on the server. When the user makes a change to the UI in the browser, data about that change is transmitted to the server over WebSockets to the Patchwork library. The change data is used to create new DOM elements. These are then compared to the current virtual DOM using Patchworks *diff* function. The difference is then sent over the WebSockets connection to the browser, which updates its DOM, changing the web page that the user sees.
+
+  * Requests to the server result in JSON being returned. When raw data is returned, a client-side JavaScript process and a template are used to translate the JSON data into HTML, which is then used to update a partial area of the DOM.
+
+  * Since all DOM manipulation is done on the server in Julia, the developers never need to use another language besides Julia. This eliminates the need to ever use HTML, CSS, and JavaScript directly. However, the Patchwork *Elem* function creates HTML elements using the same styling data used by CSS. Note however that this can still eliminate some of the complexity of HTML and CSS.
+
 
 ##### Putting the Pieces Together #####
 
