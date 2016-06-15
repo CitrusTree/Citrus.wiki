@@ -16,7 +16,7 @@ The focus here will be on those technologies that will be used to create the ini
   * Significant acceptance in scientific and engineering circles
 
 
-* [CouchBase: Server-Side Database](https://github.com/CitrusTree/Citrus/wiki/CouchBase)
+* [*CouchBase:*](https://github.com/CitrusTree/Citrus/wiki/CouchBase) Server-Side Database
 
 
 * [*PouchDB:*](https://pouchdb.com/) Client-Side Database
