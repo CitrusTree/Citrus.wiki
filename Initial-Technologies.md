@@ -1,6 +1,6 @@
 This document lists the technologies that will be used by the Citrus project and provides a rationalization for each.
 
-This is a work-in-progress. This list will be revised as new FOSS libraries are created and modified and new realizations about them are made.
+This is a work-in-progress. We will continually look for new technologies that will allow us to maximize the capabilities of Citrus while minimizing the amount of work Citrus developers need to do.
 
 The focus here will be on those technologies that will be used to create the initial releases, including and especially the MVP.
 
@@ -13,7 +13,7 @@ The focus here will be on those technologies that will be used to create the ini
 
   * Extremely fast.
 
-  * Major buy in among scientific and engineering groups
+  * Significant acceptance in scientific and engineering circles
 
 
 * [CouchBase: Server-Side Database](https://github.com/CitrusTree/Citrus/wiki/CouchBase)
@@ -36,15 +36,14 @@ The focus here will be on those technologies that will be used to create the ini
 
 * [*Polymer Web Components*](https://www.polymer-project.org/1.0/)
 
-* [*app-pouchdb:*](https://github.com/PolymerElements/app-pouchdb) Polymer Element for Working With PouchDB
+  * [*app-pouchdb:*](https://github.com/PolymerElements/app-pouchdb) Polymer Element for Working With PouchDB
+
 
 * [jQuery:](https://jquery.com/) JavaScript Utilities
 
 * [*Chrome:*](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
-  * The most advanced browser on the market today
-
-  * Google is the creator of the Polymer web component technology
+  * Google is the creator of the Polymer web component technology. Chrome can be expected to take the lead on Polymer support in browsers.
 
 
 * [*HTTPS*](https://tools.ietf.org/html/rfc2818): Secure network communications
@@ -53,6 +52,9 @@ The focus here will be on those technologies that will be used to create the ini
 * [*WebSockets:*](https://tools.ietf.org/html/rfc6455) Bi-directional Communication Between Servers and Clients
 
   * WebSockets is used by Escher to communicate between the client and the server.
+
+  * WebSockets in Citrus will use the encrypted (wss) protocol by default rather than the unencrypted (ws) protocol.
+
 
 * [Server-sent events (SSEs):](https://www.w3.org/TR/eventsource/)
 
