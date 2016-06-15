@@ -5,5 +5,3 @@ Tangled hierarchies are common in software development. Developers prefer to mod
 ##### References #####
 
 http://ericsink.com/vcbe/html/directed_acyclic_graphs.html
-
-https://en.wikipedia.org/wiki/Directed_acyclic_graph
