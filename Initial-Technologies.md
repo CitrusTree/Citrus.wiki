@@ -74,15 +74,15 @@ The focus here will be on those technologies that will be used to create the ini
   * One of the advantages of doing both server- and client-side manipulation on the server in a single language is that the same libraries, such as Reactive.jl, can be used for both.
 
 
-##### Putting the Pieces Together #####
+##### Putting the Pieces Together To Create Citrus #####
 
 The Citrus application is intended to generate Single-Page (Web) Applications (SPAs). This type of web application gives a faster, more responsive user experience and reduces network bandwidth (since non-data components are typically loaded only once), which is especially useful when the client and server are geographically separate.
 
 Applications are coded using the Escher Web UI framework for the Julia programming language.
 
-Citrus will be built around the Community Edition of CouchBase, although users are free to upgrade to CouchBase Enterprise Edition. This highlights one of the advantages of CouchBase over other CouchDB-compatible databases (CCDs): it comes in a FOSS edition, a Community Edition, and a commercial Enterprise Edition. None of the other CCDs have this range of licensing  options.
+Citrus will be built around the Community Edition of CouchBase, although users are free to upgrade to CouchBase Enterprise Edition or to any other database with a CouchDB-compatible interface. This highlights one of the advantages of CouchBase over other CouchDB-compatible databases (CCDs): it comes in a FOSS edition, a Community Edition, and a commercial Enterprise Edition. None of the other CCDs have this range of licensing  options.
 
-Database access with CouchBase will be done using N1QL, a powerful query language not available with the CCDs. This greatly simplifies database querying and manipulation.
+Database access with CouchBase will be done using N1QL, a powerful query language not available with the CCDs. This greatly simplifies database querying and manipulation. Note that, as of June, 2016, only CouchDB has this option.
 
 CouchBase databases will typically sit behind nginx web servers. This will provide security and web access for both users and admins.
 
