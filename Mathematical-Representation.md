@@ -4,7 +4,7 @@ MathJAX is "a JavaScript display engine for mathematics that works in all browse
 
 The following is an example of generating mathematical symbols using [AsciiMath](http://asciimath.org/).
 
-![MathJAX](Citrus/MathJax.png)
+![MathJAX](https://github.com/CitrusTree/Citrus/blob/master/MathJax.png)
 
 ##### Citrus #####
 
