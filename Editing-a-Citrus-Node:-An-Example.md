@@ -1,3 +1,9 @@
+Creating programs with Citrus is a generally recursive process of dragging and dropping component types from the type taxonomy into the application's component tree and then filling in the relevant fields of the newly instantiated component and/or adding child components to the current component.
+
+All components in Citrus are instances of a single type: *Ur*. Using a single type for all components guarantees that storage and processing of all components can be handled in a standardized manner.
+
+Citrus components are either Julia functions, macros, or datatypes. Instantiating a component means specifying the function or macro parameters, or else specifying fields and child elements for datatypes.
+
 The following is an (incorrect) implementation of a Citrus procedure to evaluate a poker hand for the best possible straight.
 
 ![](CitrusTree/Citrus/straight01.png)
