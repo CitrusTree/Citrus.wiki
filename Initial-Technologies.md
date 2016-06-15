@@ -50,7 +50,7 @@ The focus here will be on those technologies that will be used to create the ini
 * [*HTTPS*](https://tools.ietf.org/html/rfc2818): Secure network communications
 
 
-* WebSockets: Bi-directional Communication Between Servers and Clients
+* [*WebSockets:*](https://tools.ietf.org/html/rfc6455) Bi-directional Communication Between Servers and Clients
 
   * WebSockets is used by Escher to communicate between the client and the server.
 
