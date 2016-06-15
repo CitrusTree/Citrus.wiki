@@ -69,7 +69,10 @@ The focus here will be on those technologies that will be used to create the ini
   * Since all DOM manipulation is done on the server in Julia, the developers never need to use another language besides Julia. This eliminates the need to ever use HTML, CSS, and JavaScript directly. However, the Patchwork *Elem* function creates HTML elements using the same styling data used by CSS. Note however that this can still eliminate some of the complexity of HTML and CSS.
 
 
-* [*Functional Reactive Programming:*](http://julialang.org/Reactive.jl/)
+* [*Reactive.jl:*](http://julialang.org/Reactive.jl/) Functional Reactive Programming
+
+  * One of the advantages of doing both server- and client-side manipulation on the server in a single language is that the same libraries, such as Reactive.jl, can be used for both.
+
 
 ##### Putting the Pieces Together #####
 
