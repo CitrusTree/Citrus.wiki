@@ -4,6 +4,8 @@ All components in Citrus are instances of a single type: *Ur*. Using a single ty
 
 Citrus components are either Julia functions, macros, or datatypes. Instantiating a component means specifying the function or macro parameters, or else specifying fields and child elements for datatypes.
 
+Each component is typically a stage in a processing pipeline. Components typically have small and tightly focused functionality.
+
 The following is an (incorrect) implementation of a Citrus procedure to evaluate a poker hand for the best possible straight.
 
 ![](CitrusTree/Citrus/straight01.png)
