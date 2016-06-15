@@ -1,9 +1,12 @@
-MathJAX (for JavaScript)
-MathJAX is "a JavaScript display engine for mathematics that works in all browsers". MathJAX supports several notations. The following is an example of generating mathematical symbols using AsciiMath (http://asciimath.org/).
-Delete this content
+##### MathJAX (for JavaScript) #####
 
+MathJAX is "a JavaScript display engine for mathematics that works in all browsers". MathJAX supports several notations.
 
-Citrus
+The following is an example of generating mathematical symbols using [AsciiMath](http://asciimath.org/).
+
+![MathJAX](Citrus/MathJax.png)
+
+##### Citrus #####
 
 In Citrus, the above would be rendered using the following component structure.
 
