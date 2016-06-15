@@ -20,7 +20,7 @@ Julia has several characteristics that make it ideal for a web development langu
 * Powerful graphics and plotting capabilities.
 * Shared LLVM backends will allow cross-language optimizations
 
-Needed: A Better Way to Specify Web Servers
+##### Needed: A Better Way to Specify Web Servers #####
 
 Current web frameworks are still too imperative. Even when parts of a specification are not imperative, the developers must still write code in the underlying language to add functionality that could be specified purely declaratively. E.g., Django requires developers to write Python classes in order to define database tables. Express requires that javascript callback functions be written, which is also over-specification. Indeed, the callbacks are required only because the language that Express is written in -- JavaScript -- does not have an easy way to run multiple threads. This is over-specification with a vengeance, and yet tens of thousands of developers are doing this and similar things all the time.
 
