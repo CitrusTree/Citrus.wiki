@@ -39,11 +39,11 @@ The focus here will be on those technologies that will be used to create the ini
   * [*app-pouchdb:*](https://github.com/PolymerElements/app-pouchdb) Polymer Element for Working With PouchDB
 
 
-* [jQuery:](https://jquery.com/) JavaScript Utilities
+* [*jQuery:*](https://jquery.com/) JavaScript Utilities
 
 * [*Chrome:*](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
-  * Google is the creator of the Polymer web component technology. Chrome can be expected to take the lead on Polymer support in browsers.
+  * Google is the creator of the Polymer web component technology. Chrome can be expected to lead Polymer support in browsers.
 
 
 * [*HTTPS*](https://tools.ietf.org/html/rfc2818): Secure network communications
