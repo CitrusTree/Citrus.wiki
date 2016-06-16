@@ -1,0 +1,1 @@
+Shell scripts are components that are stored in the component dictionary along with other components. Running a shell command or script just becomes a matter of instantiating the script by filling in its parameters and then executing the shell command or script. Inputs can be validated, just as they are for other programs and functions.
