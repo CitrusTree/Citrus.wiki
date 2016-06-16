@@ -56,7 +56,7 @@ The focus here will be on those technologies that will be used to create the ini
   * WebSockets in Citrus will use the encrypted (wss) protocol by default rather than the unencrypted (ws) protocol.
 
 
-* [Server-sent events (SSEs):](https://www.w3.org/TR/eventsource/)
+* [*Server-sent events (SSEs):*](https://www.w3.org/TR/eventsource/)
 
   * SSEs are a technique whereby servers can initiate data transmission to browser clients. Once an initial connection has been established, an event stream remains open until closed by the client. SSEs are sent over traditional HTTP and have a variety of features that WebSockets lack by design such as automatic reconnection, event IDs, and the ability to send arbitrary events.
 
