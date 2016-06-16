@@ -12,7 +12,7 @@ Among the most important components needed to specify a website are middleware c
 
 For instance, Express is a popular web framework that makes heavy use of middleware. Express 4.x is relatively declarative thanks to making heavy use of middleware, so we will use that framework as an example.
 
-The Express site lists the following as key middleware components, which gives some idea of what middleware do:
+The Express site lists the following as [key middleware components](http://expressjs.com/en/resources/middleware.html), which gives some idea of what middleware do:
 
 * body-parser: previously express.bodyParser, json, and urlencoded. See also:
 * body
