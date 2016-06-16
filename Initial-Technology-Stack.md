@@ -87,4 +87,6 @@ Citrus will be built around the Community Edition of CouchBase, although users a
 
 Database access with CouchBase will be done using N1QL, a powerful *declarative* query language not available with the CCDs. This greatly simplifies database querying and manipulation. Note that, as of June, 2016, only CouchDB has this option.
 
-Citrus' CouchBase databases will sit behind nginx web servers. This will provide security and web access for both users and admins.
+Citrus' CouchBase databases will sit behind nginx web servers. This will provide security and web access for both users and administrators.
+
+![Citrus Tech Stack](https://github.com/CitrusTree/Citrus/blob/master/Citrus-tech-stack.png)
