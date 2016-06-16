@@ -14,7 +14,7 @@ For instance, Express is a popular web framework that makes heavy use of middlew
 
 The Express site lists the following as [key middleware components](http://expressjs.com/en/resources/middleware.html), which gives some idea of what middleware do:
 
-* body-parser: previously express.bodyParser, json, and urlencoded. See also:
+* body-parser
 * body
 * co-body
 * raw-body
