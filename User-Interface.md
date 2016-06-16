@@ -30,16 +30,16 @@ Consider the Ansible module component called mysql_db, which adds or removes dat
 Imagine that the CTTV has a section that looks like this:
 
 * Databases
-* MySQL
-* mysql_db
-* mysql_replication
-* mysql_user
-* mysql_variables
-* PostgreSQL
-* Oracle
-* DB2
-* MS SQL Server
-* MongoDB
+  * MySQL
+    * mysql_db
+    * mysql_replication
+    * mysql_user
+    * mysql_variables
+  * PostgreSQL
+  * Oracle
+  * DB2
+  * MS SQL Server
+  * MongoDB
 
 The user selects "mysql_db" in the CTTV, since s/he wants to add a MySQL DB to a remote host. When the mysql_db item is selected in the CTTV, a list of property components appears, as seen below.
 
