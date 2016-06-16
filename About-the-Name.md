@@ -8,5 +8,5 @@ Citrus is associated with orange juice, lemonade, limeade, etc. Good things.
 
 CitrusPalm will be easy to search for.
 
-Currently there is an investment company in Florida called "Citrus Palm Investments".
+Currently there is an investment company in Florida called "Citrus Palm Investments" but little else.
 
