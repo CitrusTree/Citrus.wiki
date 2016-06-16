@@ -9,3 +9,5 @@ Citrus takes the view that every data structure in a program with a stream inter
 Solving this problem eliminates one of the biggest problems with Functional Programming: how to deal with data transformation between mismatched data structures.
 
 Citrus removes the complexity that would normally be incurred with this approach...
+
+| Simplfying Complex Flow of Control | Worse than conventional. Because JavaScript runs in a single thread, NodeJS does as well. This makes it necessary for developers to constantly create event handler routines ("callbacks") to deal with events that occur outside of the (single) program thread. This is, quite simply, a mess. Promises promise (sorry!) to reduce the load here, but even promises are fundamentally a hack required by JavaScript's single threaded execution model. The result is that it is not uncommon for callbacks to be nested four and five levels deep. This is easily NodeJS' biggest weakness. | Citrus takes the view that every data structure in a program with a stream interface should have its own lightweight thread (Julia calls these "Tasks").
