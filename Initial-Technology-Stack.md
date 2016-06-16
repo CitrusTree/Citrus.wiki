@@ -4,6 +4,7 @@ This is a work-in-progress. We will continually look for new technologies that w
 
 The focus here will be on those technologies that will be used to create the initial releases, including and especially the MVP.
 
+![Citrus Tech Stack](https://github.com/CitrusTree/Citrus/blob/master/Citrus-tech-stack.png)
 
 * [*Julia:*](http://julialang.org/) Server-side programming language
 
@@ -88,5 +89,3 @@ Citrus will be built around the Community Edition of CouchBase, although users a
 Database access with CouchBase will be done using N1QL, a powerful *declarative* query language not available with the CCDs. This greatly simplifies database querying and manipulation. Note that, as of June, 2016, only CouchDB has this option.
 
 Citrus' CouchBase databases will sit behind nginx web servers. This will provide security and web access for both users and administrators.
-
-![Citrus Tech Stack](https://github.com/CitrusTree/Citrus/blob/master/Citrus-tech-stack.png)
