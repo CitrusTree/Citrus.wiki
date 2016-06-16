@@ -43,6 +43,8 @@ The focus here will be on those technologies that will be used to create the ini
 
 * [*Chrome:*](https://www.google.com/chrome/browser/desktop/index.html) Web Browser
 
+  * As of June, 2016, Chrome is the only browser [fully supporting Web Components](http://caniuse.com/#search=components)
+
   * Google is the creator of the Polymer web component technology. Chrome can be expected to lead Polymer support in browsers.
 
 
