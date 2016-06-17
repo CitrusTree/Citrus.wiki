@@ -4,7 +4,8 @@ Citrus will handle this problem in an elegant way. When a developer wants to see
 
 Settings for the source code display may include toggle buttons for display of:
 
+* Assertions
 * Pre-conditions
 * Post-conditions
-* "Literate" Documentation
+* "Literate" (High-level) program documentation
 * Code generation message documentation
