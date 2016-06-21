@@ -6,11 +6,13 @@ Citrus will use the Escher Web UI framework (http://escher-jl.org/) to generate 
 
 Escher functionality is based on the Web Components Standard. The key facility of the Web Components spec is that it gives developers the ability to create their own custom HTML elements which can have pre-defined behavior which can interact with its parent / sibling / child elements.  [ https://github.com/shashi/Escher.jl ]
 
+Escher's layout model is based on the new [CSS Flexbox model](https://www.w3.org/TR/css-flexbox-1/) of web page layout.
+
 Because all client and server coding is done in the same language (Julia) with the same library (Escher), interaction between the two can be and is handled by Escher. This greatly simplifies web UI coding for Citrus, since all Escher components will be wrapped by Citrus. 
 
 Working examples of Escher in action can be found at the Escher web site.
 
-### An Entire Minesweeper Game In 70 Source Lines of Code (SLOC)
+##### An Entire Minesweeper Game In 70 Source Lines of Code (SLOC) #####
 
 The power of Julia and Escher can be seen in the following example, which specifies this entire minesweeper game in 70 lines of code. The generated code runs entirely in the browser. However, when the Julia code is changed on the server, the HTML, CSS, and JavaScript code are automatically regenerated and uploaded to the browser ("hot loading") without having to stop the game.
 
