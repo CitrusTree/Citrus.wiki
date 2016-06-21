@@ -46,7 +46,7 @@ Computer scientists have known since the 1930's that all forms of computation ca
 
 The Julia programming language has several tricks up its sleeve that will enable it to declaratively specify web servers with high performance in ways that few other languages can match....
 
-A New Approach To Specifying Web Servers
+##### A New Approach To Specifying Web Applications #####
 
 In Citrus, a website is defined by a component graph, which is usually a tangled tree (basically, a directed acyclic graph (DAG) which is either a tree structure or nearly one) where each node is a component and each component has a single component type stored in a data dictionary.
 
