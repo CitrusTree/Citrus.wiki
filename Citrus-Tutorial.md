@@ -18,3 +18,6 @@ Some nodes --especially leaf nodes -- will have components associated with them.
 * A component or component type should be deleted.
   * The component or component type to be deleted will be highlighted in red. The user will be responsible for actually deleting it.
 
+##### Creating Tutorials #####
+
+Tutorials are created in the development screen. Both detail tab areas (taxonomy and component) will have a "Tutorial" tab. The content will always be the same for both. This is so that the tutorial developer will always be able to work on one side of the screen while .........
