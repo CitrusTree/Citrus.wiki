@@ -16,5 +16,5 @@ Some nodes --especially leaf nodes -- will have components associated with them.
   * The component type to be selected will be highlighted in the type taxonomy. The place where it should be dropped will be indicated by highlighting the two adjacent component tree nodes above and below the position where the node should be placed. The user will be responsible for actually moving the component into position.
 
 * A component or component type should be deleted.
-  * The component or component type will be highlighted in red. The user will be responsible for actually deleting it.
+  * The component or component type to be deleted will be highlighted in red. The user will be responsible for actually deleting it.
 
