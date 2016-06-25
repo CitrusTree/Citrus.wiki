@@ -7,3 +7,5 @@ For instance, consider a poker hand evaluator program. During the initial analys
 Citrus also contains a "watch" feature for various nodes and node types. If the analysts and the programmers are different people, the analysts can specify a watch on (say) all user domain objects, so that they are immediately notified of any changes to them. They can then accept them or revert the changes to them, etc.
 
 Citrus works well as a domain modeling tool because Citrus is based on tangled hierarchies, and tangled hierarchies are often an excellent tool for capturing a broad range of models. Many aspects of the world can naturally be modeled as Directed Acyclic Graphs (DAGs), where the graphs are hierarchies or near-hierarchies.
+
+It's worth pointing out that domain models are an excellent form of documentation. This saves even more time, since tying domain model components -- or even constraints on a component -- relieves the programmer of the need to redocument the underlying ideas all over again.
